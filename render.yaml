@@ -3,6 +3,6 @@ services:
     name: bad-blood-party
     runtime: node
     plan: free
-    buildCommand: node --check BadBlood.cjs
+    buildCommand: unzip -p BadBlood-Missions.zip BadBlood.cjs > BadBlood.cjs && node --check BadBlood.cjs
     startCommand: node BadBlood.cjs
     healthCheckPath: /health
