@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bad-blood-party
+    runtime: node
+    plan: free
+    buildCommand: node --check BadBlood.cjs
+    startCommand: node BadBlood.cjs
+    healthCheckPath: /health
